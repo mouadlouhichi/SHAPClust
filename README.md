@@ -62,8 +62,4 @@ SHAPClust/
 
 Results include cluster assignments, PCA coordinates, feature rankings, class-output SHAP arrays and baselines, predicted probabilities, LightGBM model, diagnostic metrics, and figures (PNG/PDF). The manifest records versions, seeds, configurations, hashes, and numerical additivity. Generated outputs are ignored by Git. Each run requires an empty output directory to protect earlier results. See [verified execution](docs/verification.md) for the initial end-to-end run.
 
-## Sources and attribution
 
-See [experiment protocol](docs/experiment.md) for the journal and eleven-feature configurations.
-
-Dataset: P. Cortez, A. Cerdeira, F. Almeida, T. Matos and J. Reis, *Wine Quality*, UCI Machine Learning Repository (2009), [DOI: 10.24432/C56S3T](https://doi.org/10.24432/C56S3T), CC BY 4.0. The dataset license does not determine the license of the software.
