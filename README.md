@@ -7,7 +7,7 @@ Explainable clustering of the UCI white Wine Quality dataset with K-Means, Light
 Python 3.11–3.13; the verification run used Python 3.13.5.
 
 ```bash
-git clone https://github.com/luigi-saas/SHAPClust.git
+git clone https://github.com/mouadlouhichi/SHAPClust.git
 cd SHAPClust
 python -m venv .venv
 source .venv/bin/activate
