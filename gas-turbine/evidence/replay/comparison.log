@@ -1,0 +1,4 @@
+A_main_2015_random_fit400: numerical manifest and all CSV tables agree
+B_time_2011-2014_to_2015_fit400: numerical manifest and all CSV tables agree
+C_design_2015_random_fitall: numerical manifest and all CSV tables agree
+All three runs passed the numerical comparison. Retain fresh logs, environment and provenance.

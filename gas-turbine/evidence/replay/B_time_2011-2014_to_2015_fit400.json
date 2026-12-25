@@ -1,0 +1,253 @@
+{
+  "config": {
+    "data_dir": "data",
+    "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015
+    ],
+    "output": "outputs/B_time_2011-2014_to_2015_fit400",
+    "hold_out": [
+      "CO",
+      "NOX"
+    ],
+    "split": "year",
+    "test_size": 0.2,
+    "split_seed": 42,
+    "threads": 2,
+    "plots": true,
+    "download": false,
+    "n_clusters": 3,
+    "fit_rows": 400,
+    "design_small_rows": 400,
+    "game_max_rows": 6000,
+    "kmeans_seed": 42,
+    "kmeans_n_init": 3,
+    "kmeans_max_iter": 100,
+    "pca_variance": 0.95,
+    "n_estimators": 80,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "surrogate_seed": 42,
+    "explain_rows": 600,
+    "explain_seed": 42,
+    "sensitivity_seeds": [
+      43,
+      44,
+      45,
+      46
+    ],
+    "fixed_label_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "probe_rows": 120,
+    "probe_seed": 2026,
+    "top_features": 3,
+    "random_orders": 30,
+    "lime_samples": 2000,
+    "lime_seed": 42,
+    "bootstrap_resamples": 5000,
+    "attribution_mass": 0.9
+  },
+  "features": [
+    "AT",
+    "AP",
+    "AH",
+    "AFDP",
+    "GTEP",
+    "TIT",
+    "TAT",
+    "TEY",
+    "CDP"
+  ],
+  "files": {
+    "gt_2011.csv": {
+      "sha256": "d87ceef9aa59533cc7d924d10de241b1b06ecd11f9b26bab59191ea0f8a76b9a",
+      "matches_expected": true,
+      "rows": 7411
+    },
+    "gt_2012.csv": {
+      "sha256": "be54b9d0e1a7de40c55d32fa489e75de892b000c066b5a09f09a19124ee29100",
+      "matches_expected": true,
+      "rows": 7628
+    },
+    "gt_2013.csv": {
+      "sha256": "13c437bb440ec2045bd12057e6654c41dd4107a661eac16ba2e878e897a08f9e",
+      "matches_expected": true,
+      "rows": 7152
+    },
+    "gt_2014.csv": {
+      "sha256": "c2a03c92c9c3207aad0c6be7de8d9b5b4bfa4720ad0efb2c1f21b6cec4d3f3fa",
+      "matches_expected": true,
+      "rows": 7158
+    },
+    "gt_2015.csv": {
+      "sha256": "9b08f35fde0d4b138232a605db4093c2b8bf9d6757e6f1fbd9534ad616c13591",
+      "matches_expected": true,
+      "rows": 7384
+    }
+  },
+  "n_rows": 36733,
+  "n_train": 29349,
+  "n_test": 7384,
+  "reference": {
+    "fit_rows": 400,
+    "train_counts": [
+      15716,
+      7021,
+      6612
+    ],
+    "test_counts": [
+      3607,
+      1802,
+      1975
+    ],
+    "fidelity": {
+      "correct": 7132,
+      "n": 7384,
+      "accuracy": 0.9658721560130011,
+      "macro_f1": 0.9669748987637554,
+      "per_class": [
+        {
+          "cluster": 0,
+          "precision": 0.9941089837997055,
+          "recall": 0.9356806210146936,
+          "f1": 0.9640102827763496,
+          "support": 3607
+        },
+        {
+          "cluster": 1,
+          "precision": 0.9713203463203464,
+          "recall": 0.9961154273029966,
+          "f1": 0.9835616438356164,
+          "support": 1802
+        },
+        {
+          "cluster": 2,
+          "precision": 0.916394208313872,
+          "recall": 0.9934177215189873,
+          "f1": 0.9533527696793003,
+          "support": 1975
+        }
+      ],
+      "confusion": [
+        [
+          3375,
+          53,
+          179
+        ],
+        [
+          7,
+          1795,
+          0
+        ],
+        [
+          13,
+          0,
+          1962
+        ]
+      ]
+    }
+  },
+  "exact_game": {
+    "players": 9,
+    "coalitions": 512,
+    "rows": 400,
+    "v_N": 0.3250542719054897,
+    "efficiency_error": 1.1102230246251565e-16,
+    "spearman_with_treeshap": 0.8166666666666667
+  },
+  "treeshap": {
+    "explain_rows": 600,
+    "max_additivity_error": 1.1324274851176597e-14
+  },
+  "local_example": {
+    "test_position": 38,
+    "source_row": 29387,
+    "cluster": 1,
+    "sum_of_credits": 4.835579683584885
+  },
+  "sensitivity": {
+    "fits": 72,
+    "fixed_label_rank_rho": [
+      0.9666666666666667,
+      1.0,
+      0.9166666666666666,
+      0.9666666666666667,
+      0.9833333333333333
+    ]
+  },
+  "comparison": {
+    "probe_rows": 120,
+    "treeshap_additivity_error": 9.103828801926284e-15,
+    "mean_features_for_90pct_mass": {
+      "TreeSHAP": 4.0,
+      "LIME": 4.916666666666667
+    },
+    "mean_rank_agreement_spearman": 0.8202777777777778,
+    "top3_overlap": 0.8277777777777777,
+    "mean_effects": {
+      "TreeSHAP": {
+        "deletion": 2.8123161530860314,
+        "insertion": 1.7241664233956877
+      },
+      "LIME": {
+        "deletion": 2.6615566767144374,
+        "insertion": 2.36671264455805
+      },
+      "Random": {
+        "deletion": 1.0691729668853105,
+        "insertion": 0.682336876314925
+      }
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 60.05,
+  "artifact_hashes": {
+    "figures/cluster_0_feature_profiles.pdf": "4461e7ffb34ca39aa0a687521e67a9b107e8fe57c92c1363e2f91764b0bc18cd",
+    "figures/cluster_0_feature_profiles.png": "679ec905788168fccdef5ae8da90a6a4761f06a7c0ba354ec9519d83217a450c",
+    "figures/cluster_0_shap.pdf": "4b13c9a0ba5b930b9ebaa3d8152974b4a6b793375b098c13042e35c1021cda67",
+    "figures/cluster_0_shap.png": "d2266acaaccc83c6c5af057f7b97c2262b7486770c18a29a922dbb176770be2a",
+    "figures/cluster_1_feature_profiles.pdf": "bdca2c8562156e324c87ee7c4121fb2d1389803d7f8c72f6e16a455ff7685a60",
+    "figures/cluster_1_feature_profiles.png": "14b8ace20bd515b59346d5371174d928bfdfe63da1319622fe527b8ad3b1b231",
+    "figures/cluster_1_shap.pdf": "e047ca8601d7da8d9908ceee37615314459758f5c9942bb261d2fd27979c1f51",
+    "figures/cluster_1_shap.png": "409810bdacaa7b8280a69c4a3a0fd53ee3d704ed7dddb2ad7338015f16095fdc",
+    "figures/cluster_2_feature_profiles.pdf": "f8bcfa2af8220902f58f9c882a7f43530d2ecc6468e7f99bbf423586a50a2f76",
+    "figures/cluster_2_feature_profiles.png": "07f9a07417f4e36f3d2f5c879071cd7962d914e3f6571c00cb140d710c614d00",
+    "figures/cluster_2_shap.pdf": "5c664735317b19595f4fdc092849ee92c0a62edc3b23b77610ff2c4c41299c2a",
+    "figures/cluster_2_shap.png": "bf3595bb610a380f586940cca6441aa5daf87b7d01820098a9583e4eff28fe10",
+    "figures/game_vs_treeshap.pdf": "94ec948cde21abda72b2dcdc2635089191d4f94710dbbe117e0895fbaf818e20",
+    "figures/game_vs_treeshap.png": "644090353221896674f522371ab9644e9d57ff0b2be659593a9d8ca4f7c196e3",
+    "figures/global_shap.pdf": "46e854d6cbcc605251ff1eba0605534bb56ba556502aa65a4a8832a4aa2c5a9d",
+    "figures/global_shap.png": "14cc4ac58daa2ad12f58d085655cad6efb674bbaf0de32157f7b2092fce07c44",
+    "figures/heldout_outcomes_by_cluster.pdf": "c4a94aa2a8e3033b84fc17c48d44d291cd429cbf79d7ca78e5bbe565e902a7e9",
+    "figures/heldout_outcomes_by_cluster.png": "0845e21de928e360b419e20b086007e98d4cc2014bdd63b0cb04921e4f7cf928",
+    "figures/pca_clusters.pdf": "a6e75cf9b78db17ce23d15567bf81871d5c58a20ce7d33eb3c2708906f3e1678",
+    "figures/pca_clusters.png": "767a55e54c10c5715a3eb3a1b18de54ae4997fb9009b98fefc6963244b94a294",
+    "figures/pca_variance.pdf": "18769eac6ebeab4f3f708ab79b914e77f1fd48b62090463494a356b587d2dfd2",
+    "figures/pca_variance.png": "8f803fdfae93fedf19beeda759cf8d0eb1146cb67729f88f82b00be1d24fe590",
+    "tables/cluster_medians_train.csv": "149ccf5e62b861db191f8ccae331f3cb7d49682f83c128c59370d90b686f4873",
+    "tables/cluster_selection_heldout.csv": "60860750e4e15591d04b5f1f8ca1438f929f30249a9f724e9fa305cd96527f69",
+    "tables/heldout_outcomes_by_cluster.csv": "5935b95aede1a4c63112ebbde4003b829f8204eacf75e789527aad31a0b2f19f",
+    "tables/table_3_2_game_vs_treeshap.csv": "0def0483a59cee8bb8349d6e1bc822e43e8a88e31f558edec7f9e215f09a7556",
+    "tables/table_3_3_cluster_and_local.csv": "ceaeda94e9ba815c2c865b44ef84353ac2a7bfde4721d09f42b997fce105399b",
+    "tables/table_3_5_fidelity.csv": "55e4d887a0f1a69c99fc3a262e2fdec0a0eb5b0466a036095305c564995d8213",
+    "tables/table_3_6_sensitivity.csv": "72917d31fa047a757af1de20a22d6724172ed8a3c85e3e7704e169fb058a1120",
+    "tables/table_3_7_comparison.csv": "918b4a336549eed386fdef165e0534996099c11b16981bfc4371207cc959afc2"
+  }
+}

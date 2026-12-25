@@ -1,0 +1,10 @@
+7384 rows (random split: 5907 train / 1477 test), 9 clustering features
+Reference surrogate fidelity: 1448/1477, macro-F1 0.9743
+Exact game: v(N)=0.3452, efficiency error 1.11e-16
+Sensitivity: 8 designs x 9 fits ...
+TreeSHAP vs LIME vs random ...
+Done in 224.8 s. Results: <replay_directory>/outputs/C_design_2015_random_fitall
+
+real	3m47.672s
+user	5m11.510s
+sys	0m23.293s

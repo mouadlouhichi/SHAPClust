@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "replay_date": "2026-12-24",
+  "source_unchanged": true,
+  "source_receipt": "../source_recovery.json",
+  "original_archive_hash": "58f9212f44f90efe78d034fc860da786de7cccae148a8e17eb4474f887d70651",
+  "replay_numeric_archive_hash": "f4b6d1b86d9c74f14afa11cd79c0edfeaca8b5edd0242c63486f4cbb1e358a72",
+  "direct_versions_match": true,
+  "tests_passed": 4,
+  "tests_failed": 0,
+  "comparison": {
+    "discrete": "exact",
+    "absolute_tolerance": 1e-08,
+    "relative_tolerance": 1e-07,
+    "excluded": [
+      "runtime_seconds",
+      "artifact_hashes (cross-run plot byte comparison)"
+    ]
+  },
+  "runs": [
+    {
+      "run": "A_main_2015_random_fit400",
+      "correct": 1461,
+      "tested": 1477,
+      "macro_f1": 0.9855563395033884,
+      "coalitions": 512,
+      "efficiency_error": 1.6653345369377348e-16,
+      "runtime_seconds": 51.88,
+      "numerical_manifest_and_csv_match": true,
+      "csv_tables": 8,
+      "verified_fresh_artifacts": 30
+    },
+    {
+      "run": "B_time_2011-2014_to_2015_fit400",
+      "correct": 7132,
+      "tested": 7384,
+      "macro_f1": 0.9669748987637554,
+      "coalitions": 512,
+      "efficiency_error": 1.1102230246251565e-16,
+      "runtime_seconds": 60.05,
+      "numerical_manifest_and_csv_match": true,
+      "csv_tables": 8,
+      "verified_fresh_artifacts": 30
+    },
+    {
+      "run": "C_design_2015_random_fitall",
+      "correct": 1448,
+      "tested": 1477,
+      "macro_f1": 0.9742604921239476,
+      "coalitions": 512,
+      "efficiency_error": 1.1102230246251565e-16,
+      "runtime_seconds": 224.8,
+      "numerical_manifest_and_csv_match": true,
+      "csv_tables": 8,
+      "verified_fresh_artifacts": 30
+    }
+  ]
+}

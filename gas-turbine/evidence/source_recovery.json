@@ -1,0 +1,31 @@
+{
+  "uploaded_zip_sha256": "f641d515b65a835036bddc2074342d676e43d34615d13fc140675d9e0c6e4546",
+  "original_files_sha256": {
+    "run.py": "5b7011e71bb3ac0e40532db9861ecfc1a7717655c95b71bfa87e029dbe3b0674",
+    "README.md": "b2e1e67aabad993c3de9e4d945881a9fde3421a3d4d59567869753c0651b5efd",
+    "pyproject.toml": "168f81b6ac7af1ba8ddfb1572d35fbf7abbc5deda728463ec85715372ca4b364",
+    "run_all.ipynb": "12d5327da3520586e6db7b8612ae2186f6b5c21ba50cb1a33da254b4249b5464",
+    "src/shapclust_gt/__init__.py": "e7fd7541ce41048624f9bb3d4b650ec8c7dac7e3f05d6caf12e80be11d2bdd6f",
+    "src/shapclust_gt/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "src/shapclust_gt/cli.py": "bb3b0e57ea18f88ec84518f84f55f3e5e572ec7e88214e0001e2fb030134df56",
+    "src/shapclust_gt/comparison.py": "69eda9316e6fa31050f8a818b6159ebb3a781cb014fa7dc137b2885d82705acd",
+    "src/shapclust_gt/config.py": "cd17a0b0abca289572845f8a45feab908a723f730070f7d6e58a667ef8ef8053",
+    "src/shapclust_gt/data.py": "c8fbc18612b92b768b3dfbc9f60ae88e45f62d7d1f44ddd88079f8dc9a1c8190",
+    "src/shapclust_gt/explain.py": "db4bde96bb946e2508cd26d0b7699bb5e94c86baebb194b46f5c7fffc2db33cd",
+    "src/shapclust_gt/game.py": "21cbe8673f43c2f36e839421a9e0ef819d0a689fe94d4f40dd1841d25b885c15",
+    "src/shapclust_gt/partition.py": "43d3acd64ab9f24c850f7f507010018b84982c5818178c7b45284ab4f1efa26b",
+    "src/shapclust_gt/pipeline.py": "dcf39e675d856327b086a8e907d0cde0a647f1952cbb951980290831ab484517",
+    "src/shapclust_gt/plots.py": "e9d4812e53acd86587dffb7a88c386ab80b16e3185b2b6cfa32fe3af61617726",
+    "src/shapclust_gt/sensitivity.py": "bc0dc6919b4e4be9705662fe12763c80c3b035bad8140bb64767ca1c74f90d1f",
+    "src/shapclust_gt/surrogate.py": "68bcb397ba24746d75948d2ba983cb06cc174c0d498bb6fec09da9d5b87807b3",
+    "tests/test_core.py": "28eb6e125a2c76f548791860ec6b9961f6e0e85d851777fd8bba1c5b64101ede",
+    "data/README.md": "a320c3bd717f37c3ce171ce008943aee1244f9453b4067bf534e0a82e181fcd8",
+    "data/gt_2011.csv": "d87ceef9aa59533cc7d924d10de241b1b06ecd11f9b26bab59191ea0f8a76b9a",
+    "data/gt_2012.csv": "be54b9d0e1a7de40c55d32fa489e75de892b000c066b5a09f09a19124ee29100",
+    "data/gt_2013.csv": "13c437bb440ec2045bd12057e6654c41dd4107a661eac16ba2e878e897a08f9e",
+    "data/gt_2014.csv": "c2a03c92c9c3207aad0c6be7de8d9b5b4bfa4720ad0efb2c1f21b6cec4d3f3fa",
+    "data/gt_2015.csv": "9b08f35fde0d4b138232a605db4093c2b8bf9d6757e6f1fbd9534ad616c13591"
+  },
+  "reference_results_zip_sha256": "58f9212f44f90efe78d034fc860da786de7cccae148a8e17eb4474f887d70651",
+  "identical_loose_archive_files": 97
+}
