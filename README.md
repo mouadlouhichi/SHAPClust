@@ -1,5 +1,11 @@
 # SHAPClust
 
+## Thesis reproducibility: Gas Turbine
+
+The thesis experiments, verified results, and execution instructions are in [**gas-turbine/**](gas-turbine/README.md). From the repository root, enter `gas-turbine/` and follow that guide. The original Wine Quality implementation is retained below for archival reproducibility.
+
+## Original study
+
 Explainable clustering of the UCI white Wine Quality dataset with K-Means, LightGBM and TreeSHAP. The implementation provides reusable modules and a command-line workflow.
 
 ## Installation
